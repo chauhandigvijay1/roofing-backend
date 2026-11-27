@@ -536,7 +536,8 @@ async function enrichDomain(rawDomain) {
       "license", "partner", "gaf", "owens", "certainteed", "tamko", "iko", "atlas",
       "malarkey", "carlisle", "firestone", "versico", "angie", "homeadvisor",
       "guildquality", "houzz", "yelp", "google-review", "header", "footer", "hero-bg",
-      "pattern", "divider", "bg-", "background", "arrow", "check", "loader", "spinner"
+      "pattern", "divider", "bg-", "background", "arrow", "check", "loader", "spinner",
+      "rectangle", "chevron", "shape"
     ];
     const attrRegex = /(?:src|data-src|data-orig-src|data-lazy-src)=["']([^"']+\.(?:jpg|jpeg|png|webp)[^"']*)["']/gi;
     for (const match of html.matchAll(attrRegex)) {
